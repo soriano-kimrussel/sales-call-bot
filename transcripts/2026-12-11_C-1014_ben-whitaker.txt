@@ -1,0 +1,17 @@
+Call ID: C-1014
+Date: 2026-12-11
+Rep: Lisa Morgan
+Prospect: Ben Whitaker
+Prospect Email: ben@whitakerbooks.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1014-ben-fake/view
+---
+[00:04] Lisa Morgan: Ben, thanks for taking the call. Tell me how you schedule your shop staff today.
+[00:25] Ben Whitaker: There are four of us. I write the week on a piece of paper on Sunday evening.
+[00:46] Lisa Morgan: Does that ever cause problems?
+[01:01] Ben Whitaker: Not really. We all know each other's hours. I filled in your form because I was curious.
+[01:23] Lisa Morgan: Fair enough. Are you planning to open another shop or hire?
+[01:42] Ben Whitaker: No. We are a small bookshop and we will stay one.
+[01:59] Lisa Morgan: Then to be honest you may not need a tool like ours yet.
+[02:17] Ben Whitaker: That is what I thought. I don't really have a problem to solve here.
+[02:37] Lisa Morgan: I appreciate the honesty. If things change, you know where we are.
+[02:56] Ben Whitaker: Sure. Thanks for not pushing.

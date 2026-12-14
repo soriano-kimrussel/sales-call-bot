@@ -1,0 +1,17 @@
+Call ID: C-1011
+Date: 2026-12-09
+Rep: Mike Reynolds
+Prospect: Laura Kim
+Prospect Email: laura.kim@kimdesignstudio.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1011-laura-fake/view
+---
+[00:04] Mike Reynolds: Laura, nice to meet you. What made you look at Tallyboard?
+[00:22] Laura Kim: We are twelve designers and half of us are part time. Nobody knows who is in the studio on which day.
+[00:45] Mike Reynolds: The weekly availability view solves that. Everyone sets their days once.
+[01:05] Laura Kim: I tried it over the weekend. It took me ten minutes to set up the whole team.
+[01:26] Mike Reynolds: Then Starter is the right plan. 1,200 dollars a year for up to fifteen people.
+[01:47] Laura Kim: That is fine. Yes, let's do it.
+[02:02] Mike Reynolds: Great. Where should I send the invoice?
+[02:18] Laura Kim: Send it to me. Our bookkeeping service pays the bills, so it will come from their side.
+[02:40] Mike Reynolds: No problem. You will have it in ten minutes.
+[02:57] Laura Kim: Thanks. Happy to get this sorted.

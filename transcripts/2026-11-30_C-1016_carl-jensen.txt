@@ -1,0 +1,17 @@
+Call ID: C-1016
+Date: 2026-11-30
+Rep: John Carter
+Prospect: Carl Jensen
+Prospect Email: carl.jensen@jensenfreight.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1016-carl-fake/view
+---
+[00:04] John Carter: Carl, you said you were also talking to RosterPilot. How do we compare?
+[00:24] Carl Jensen: You are close on features. RosterPilot has route planning built in, and we need that.
+[00:45] John Carter: We connect to route planning tools through our integrations.
+[01:04] Carl Jensen: I know, but with them it is one product. And they gave us a three-year price lock.
+[01:25] John Carter: We could match a price lock.
+[01:40] Carl Jensen: It is not only price. My operations manager used RosterPilot at his last company and he trusts it.
+[02:03] John Carter: Is the decision final?
+[02:17] Carl Jensen: We signed their order form yesterday. I took this call to let you know.
+[02:37] John Carter: Thanks for telling me. I wish you a smooth rollout.
+[02:55] Carl Jensen: Thanks, John.

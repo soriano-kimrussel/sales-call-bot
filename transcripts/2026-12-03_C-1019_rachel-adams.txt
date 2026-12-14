@@ -1,0 +1,18 @@
+Call ID: C-1019
+Date: 2026-12-03
+Rep: David Chen
+Prospect: Rachel Adams
+Prospect Email: rachel@adamsretail.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1019-rachel-fake/view
+---
+[00:04] David Chen: Rachel, you have seen the proposal for your six stores. Any thoughts?
+[00:24] Rachel Adams: The store managers want it. Head office is less excited about the bill.
+[00:44] David Chen: The proposal is the Scale plan at 12,000 dollars a year for 150 staff.
+[01:04] Rachel Adams: Our budget line for software per store is one thousand a year. That is six thousand in total.
+[01:26] David Chen: So we are at double your budget.
+[01:42] Rachel Adams: Exactly. I can't take a proposal at twice the budget to my finance director.
+[02:02] David Chen: What about starting with three stores on Growth?
+[02:19] Rachel Adams: Then half my managers get nothing. I would rather wait than do half.
+[02:39] David Chen: Is there any chance the budget changes?
+[02:55] Rachel Adams: Not before the new financial year in April. For now the price is the blocker.
+[03:16] David Chen: I will come back to you in March then.

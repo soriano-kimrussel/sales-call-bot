@@ -1,0 +1,17 @@
+Call ID: C-1008
+Date: 2026-12-14
+Rep: David Chen
+Prospect: Marcus Lee
+Prospect Email: marcus.lee@leefitness.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1008-marcus-fake/view
+---
+[00:04] David Chen: Marcus, thanks for hopping on. I wanted to walk you through the trainer schedule view.
+[00:26] Marcus Lee: Sure, but I have to warn you, I only have about ten minutes. I am covering the front desk.
+[00:48] David Chen: No problem. Here you can see all four gyms on one screen.
+[01:06] Marcus Lee: OK. That looks clean. Can trainers block their own time off?
+[01:25] David Chen: Yes, they request it in the app and the manager approves.
+[01:43] Marcus Lee: Right. Sorry, one second, a member needs me.
+[02:00] David Chen: Take your time.
+[02:14] Marcus Lee: I am back. Look, this seems interesting but I really can't focus right now.
+[02:34] David Chen: Shall we find another slot?
+[02:49] Marcus Lee: Email me some times. I have to go, sorry.

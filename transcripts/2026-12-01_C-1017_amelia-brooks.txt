@@ -1,0 +1,18 @@
+Call ID: C-1017
+Date: 2026-12-01
+Rep: Sarah Mitchell
+Prospect: Amelia Brooks
+Prospect Email: amelia@brookscatering.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1017-amelia-fake/view
+---
+[00:04] Sarah Mitchell: Amelia, how did the wedding weekend go with the new staffing board?
+[00:23] Amelia Brooks: Smoothest weekend this year. Nobody turned up at the wrong venue.
+[00:42] Sarah Mitchell: That is what we like to hear.
+[00:57] Amelia Brooks: My only question is the contract length. I do not want to be locked in for years.
+[01:18] Sarah Mitchell: It is an annual plan. You can cancel before each renewal.
+[01:36] Amelia Brooks: Then I am happy. Growth at 4,800, right?
+[01:52] Sarah Mitchell: Correct, for up to 60 staff.
+[02:07] Amelia Brooks: Good. Count us in. Please send the invoice to me.
+[02:24] Sarah Mitchell: On its way. When should we expect payment?
+[02:41] Amelia Brooks: We pay invoices at the start of the week after next. That is our normal cycle.
+[03:02] Sarah Mitchell: Perfect. Thank you, Amelia.

@@ -1,0 +1,17 @@
+Call ID: C-1013
+Date: 2026-12-10
+Rep: David Chen
+Prospect: Grace Howard
+Prospect Email: grace@howardvet.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1013-grace-fake/view
+---
+[00:04] David Chen: Grace, welcome back. Did the vets get a chance to try the on-call rota?
+[00:24] Grace Howard: They did, and for once nobody argued about who is on call at the weekend.
+[00:44] David Chen: That is the fairness counter doing its job.
+[01:01] Grace Howard: It is worth the money for that alone. What plan are we on with 32 people?
+[01:21] David Chen: Growth, at 4,800 dollars a year.
+[01:37] Grace Howard: OK. I have the budget. Let's go ahead.
+[01:53] David Chen: Fantastic. I will send the payment link.
+[02:09] Grace Howard: I will pay it once my practice manager has checked the invoice details, probably in a day or two.
+[02:32] David Chen: That is fine. Thank you, Grace.
+[02:47] Grace Howard: Thank you. The team is happy.

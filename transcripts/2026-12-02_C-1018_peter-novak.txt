@@ -1,0 +1,17 @@
+Call ID: C-1018
+Date: 2026-12-02
+Rep: Anna Kowalski
+Prospect: Peter Novak
+Prospect Email: peter.novak@novakcleaning.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1018-peter-fake/view
+---
+[00:04] Anna Kowalski: Peter, thanks for your time. What did you think of the demo video?
+[00:23] Peter Novak: It looked fine. I have not watched all of it yet.
+[00:40] Anna Kowalski: Is scheduling your cleaning crews a problem at the moment?
+[00:58] Peter Novak: Sometimes. It depends on the week.
+[01:14] Anna Kowalski: Would a free trial help you judge?
+[01:30] Peter Novak: Maybe. Can you send me some information by email?
+[01:47] Anna Kowalski: Of course. Is there a plan or price range you have in mind?
+[02:06] Peter Novak: I have not thought about it. I will look at what you send.
+[02:24] Anna Kowalski: Shall I call you next week?
+[02:39] Peter Novak: I will get back to you if it is interesting.

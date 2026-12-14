@@ -1,0 +1,17 @@
+Call ID: C-1015
+Date: 2026-12-11
+Rep: Mike Reynolds
+Prospect: Nina Alvarez
+Prospect Email: nina@alvarezclinic.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1015-nina-fake/view
+---
+[00:04] Mike Reynolds: Nina, last time you had questions for your IT advisor. Did you get answers?
+[00:24] Nina Alvarez: Some. My worry has not gone away. Staff schedules in a clinic include sensitive information.
+[00:46] Mike Reynolds: We encrypt data in transit and at rest, and we have a data processing agreement.
+[01:07] Nina Alvarez: I read it. But you are a young company. I could not find any independent security audit.
+[01:29] Mike Reynolds: Our audit is in progress and the report is expected next quarter.
+[01:48] Nina Alvarez: That is my point. I had a bad experience with a vendor that lost our data two years ago.
+[02:10] Mike Reynolds: I understand. Would a call with our security lead help?
+[02:28] Nina Alvarez: Maybe. I am not comfortable trusting you with this until I see the audit report.
+[02:49] Mike Reynolds: I will send you the report as soon as it is out.
+[03:06] Nina Alvarez: Do that. Until then I will not move forward.

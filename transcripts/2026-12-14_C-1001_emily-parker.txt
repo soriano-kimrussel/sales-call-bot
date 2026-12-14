@@ -1,0 +1,18 @@
+Call ID: C-1001
+Date: 2026-12-14
+Rep: John Carter
+Prospect: Emily Parker
+Prospect Email: emily@parkerdental.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1001-emily-fake/view
+---
+[00:04] John Carter: Hi Emily, thanks for making time. Last week you said scheduling across your three clinics was the big headache. Is that still the case?
+[00:31] Emily Parker: Very much. We run three locations and the front desks still call each other to swap hygienists. Last month we double-booked a chair twice.
+[00:58] John Carter: That is exactly what the shared roster in Tallyboard fixes. Each clinic sees the same live schedule, and a swap needs one tap from the manager.
+[01:26] Emily Parker: I saw that in the trial. My office managers liked the mobile app. What does it cost for about forty staff?
+[01:50] John Carter: Forty people puts you on the Growth plan. That is 4,800 dollars a year, with onboarding included.
+[02:13] Emily Parker: That is less than what the double bookings cost us. Is the payroll export in Growth or only in the bigger plan?
+[02:37] John Carter: It is in Growth. You get the export to your payroll provider and SMS shift reminders.
+[02:58] Emily Parker: Good. I do not need to think about this any longer. Let's go ahead with Growth.
+[03:19] John Carter: Great. I will send the order form and payment link right after this call.
+[03:39] Emily Parker: Send it today and I will pay it this afternoon. I want the clinics live before the holidays.
+[04:01] John Carter: Done. Your onboarding call will be Thursday. Welcome aboard, Emily.

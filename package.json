@@ -1,0 +1,37 @@
+{
+  "name": "sales-call-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slack bot that analyzes sales calls, reports weekly numbers and checks purchases in Airtable",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/cli/start.ts",
+    "ingest": "tsx src/cli/ingest.ts",
+    "report:now": "tsx src/cli/report-now.ts",
+    "purchases:check": "tsx src/cli/purchases-check.ts",
+    "airtable:seed": "tsx src/cli/airtable-seed.ts",
+    "data:generate": "tsx scripts/generate-sample-data.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@slack/bolt": "^5.2.0",
+    "@slack/web-api": "^8.8.0",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "node-cron": "^4.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

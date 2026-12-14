@@ -1,0 +1,18 @@
+Call ID: C-1003
+Date: 2026-12-14
+Rep: Sarah Mitchell
+Prospect: Priya Nair
+Prospect Email: priya@nairphysio.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1003-priya-fake/view
+---
+[00:04] Sarah Mitchell: Hi Priya. You booked this call from the pricing page, so I guess you have a plan in mind?
+[00:26] Priya Nair: Yes. We are a small physio practice, nine therapists. I think Starter is enough for us.
+[00:48] Sarah Mitchell: It is. Starter covers up to fifteen people and costs 1,200 dollars a year.
+[01:08] Priya Nair: Does it include the patient-facing availability link? That is the main reason I am here.
+[01:30] Sarah Mitchell: Yes, the public availability page is in every plan.
+[01:48] Priya Nair: Perfect. And can I move to Growth later if we hire?
+[02:06] Sarah Mitchell: Any time. We only charge the difference for the months that are left.
+[02:26] Priya Nair: Then yes, sign us up for Starter. I already have approval from my partner.
+[02:46] Sarah Mitchell: Wonderful. I am sending the payment link now.
+[03:03] Priya Nair: I will pay by card tomorrow morning when our bookkeeper is in.
+[03:22] Sarah Mitchell: That works. Thanks Priya.

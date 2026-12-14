@@ -1,0 +1,18 @@
+Call ID: C-1002
+Date: 2026-12-14
+Rep: John Carter
+Prospect: Robert Hayes
+Prospect Email: robert.hayes@hayeslogistics.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1002-robert-fake/view
+---
+[00:04] John Carter: Robert, good to talk again. How did the trial go with your dispatch team?
+[00:24] Robert Hayes: The tool works. Dispatchers liked the drag and drop. My problem is the number on your quote.
+[00:46] John Carter: The quote was for the Scale plan at 12,000 dollars a year, because you have 180 drivers.
+[01:08] Robert Hayes: Twelve thousand is more than double what we pay today. We spend about five thousand on our current tool.
+[01:32] John Carter: I understand. The difference is the overtime alerts. You told me overtime cost you about 30,000 dollars last year.
+[01:57] Robert Hayes: Maybe, but I can't prove that saving to my CFO yet. On paper it is just a price increase.
+[02:19] John Carter: I could offer 10 percent off for a two-year term.
+[02:36] Robert Hayes: That still leaves it at almost eleven thousand. It is simply too expensive for us this year. If you could get near seven thousand we would have a conversation.
+[03:06] John Carter: I can't get to seven on Scale. I could ask about a phased rollout with fewer drivers.
+[03:27] Robert Hayes: You can send that, but I am not promising anything. At this price it is a no.
+[03:48] John Carter: Understood. I will send a phased option by Friday.

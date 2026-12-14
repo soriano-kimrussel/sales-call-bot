@@ -1,0 +1,17 @@
+Call ID: C-1009
+Date: 2026-12-07
+Rep: John Carter
+Prospect: Sophia Turner
+Prospect Email: sophia.turner@turnercare.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1009-sophia-fake/view
+---
+[00:04] John Carter: Sophia, thank you for bringing your operations lead last time. Did the pilot in the two care homes answer your questions?
+[00:29] Sophia Turner: It did. Night shift coverage was our worry and the gaps report showed them a week ahead.
+[00:51] John Carter: That report is part of the Scale plan, which you need for 220 carers. It is 12,000 dollars a year.
+[01:14] Sophia Turner: We compared that to agency fees for uncovered shifts. It pays for itself in two months.
+[01:36] John Carter: Do you need anything else from me to decide?
+[01:53] Sophia Turner: No. The board approved the budget on Friday. We are going ahead with Scale.
+[02:13] John Carter: That is great news. I will send the contract today.
+[02:31] Sophia Turner: Our finance team pays by bank transfer, so expect the payment in a few days.
+[02:51] John Carter: Perfect. We start onboarding as soon as the contract is signed.
+[03:10] Sophia Turner: Good. Looking forward to it.

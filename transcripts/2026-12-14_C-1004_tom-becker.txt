@@ -1,0 +1,18 @@
+Call ID: C-1004
+Date: 2026-12-14
+Rep: Sarah Mitchell
+Prospect: Tom Becker
+Prospect Email: tom@beckerauto.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1004-tom-fake/view
+---
+[00:04] Sarah Mitchell: Tom, thanks for joining. You have had two weeks with the trial in the workshop. What is the verdict?
+[00:27] Tom Becker: The mechanics actually use it, which surprised me. The shift swap feature saved my Saturday twice.
+[00:50] Sarah Mitchell: Glad to hear it. For your 35 people the Growth plan fits, at 4,800 dollars a year.
+[01:11] Tom Becker: I expected that. The price is fair for what it does.
+[01:29] Sarah Mitchell: Is there anything stopping you from starting this month?
+[01:47] Tom Becker: No. I am in. We'll take the Growth plan.
+[02:03] Sarah Mitchell: Great. I will send the invoice today.
+[02:19] Tom Becker: One thing: our accounts person pays invoices on the next payment run, so the money may take a few days.
+[02:42] Sarah Mitchell: No problem. Your account stays active in the meantime.
+[03:00] Tom Becker: Good. Send it to me and I will forward it to accounts.
+[03:18] Sarah Mitchell: Will do. Thanks Tom.

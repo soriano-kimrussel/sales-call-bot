@@ -1,0 +1,17 @@
+Call ID: C-1020
+Date: 2026-12-04
+Rep: Lisa Morgan
+Prospect: Omar Farouk
+Prospect Email: omar@faroukpharmacy.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1020-omar-fake/view
+---
+[00:04] Lisa Morgan: Omar, good to see you again. Did the pharmacists try the rota over the last two weeks?
+[00:26] Omar Farouk: Yes, in all four pharmacies. The locum booking feature is what convinced me.
+[00:46] Lisa Morgan: It is popular with pharmacies. For 38 staff you are on Growth, 4,800 dollars a year.
+[01:07] Omar Farouk: That is within what I planned.
+[01:22] Lisa Morgan: Then shall we get you started?
+[01:37] Omar Farouk: Yes. We will take it. Please make the invoice out to Farouk Group, that is our holding company.
+[02:00] Lisa Morgan: Sure. Who pays the invoice?
+[02:15] Omar Farouk: The group finance team pays everything centrally.
+[02:32] Lisa Morgan: Understood. The invoice goes out today.
+[02:48] Omar Farouk: Thank you, Lisa.

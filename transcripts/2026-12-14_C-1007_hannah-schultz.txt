@@ -1,0 +1,17 @@
+Call ID: C-1007
+Date: 2026-12-14
+Rep: Lisa Morgan
+Prospect: Hannah Schultz
+Prospect Email: hannah@schultzbakery.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1007-hannah-fake/view
+---
+[00:04] Lisa Morgan: Hi Hannah. You were comparing a few tools. Where did you land?
+[00:23] Hannah Schultz: Honestly, we are leaning towards ShiftNest. We have used their time clock for a year.
+[00:44] Lisa Morgan: What does ShiftNest give you that we do not?
+[01:01] Hannah Schultz: The time clock and the schedule are in one app there, and they offered us the scheduling module at half price because we are already a customer.
+[01:29] Lisa Morgan: We integrate with their time clock, so you could keep it.
+[01:47] Hannah Schultz: I know, but then I have two vendors and two bills. Your scheduling is nicer, I will say that.
+[02:09] Lisa Morgan: Would a side by side trial for one of your bakeries help?
+[02:27] Hannah Schultz: I don't think so. We have pretty much decided to stay with ShiftNest. I wanted to tell you directly.
+[02:50] Lisa Morgan: I appreciate that. Can I check in after six months?
+[03:08] Hannah Schultz: Sure, no harm in that.

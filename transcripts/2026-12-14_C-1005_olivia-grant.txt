@@ -1,0 +1,17 @@
+Call ID: C-1005
+Date: 2026-12-14
+Rep: Mike Reynolds
+Prospect: Olivia Grant
+Prospect Email: olivia.grant@grantevents.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1005-olivia-fake/view
+---
+[00:04] Mike Reynolds: Olivia, thanks for the time. How is the events season going?
+[00:23] Olivia Grant: Crazy. That is actually my issue. We are in the middle of our busiest quarter.
+[00:44] Mike Reynolds: Then the staffing board could help right away. Most teams are set up in a week.
+[01:05] Olivia Grant: I believe you, and I like the product. But I can't switch tools while we run forty events before New Year.
+[01:29] Mike Reynolds: What if we did the setup for you?
+[01:45] Olivia Grant: It is not the setup. My coordinators would have to learn something new in peak season. The timing is just wrong.
+[02:09] Mike Reynolds: When would be a better moment?
+[02:24] Olivia Grant: Call me in the second half of January. Things are quiet then and I will have budget for the new year.
+[02:47] Mike Reynolds: I will put a call in the calendar for late January.
+[03:05] Olivia Grant: Please do. I do want this, just not now.

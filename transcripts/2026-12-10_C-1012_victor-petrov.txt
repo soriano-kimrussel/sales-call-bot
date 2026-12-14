@@ -1,0 +1,18 @@
+Call ID: C-1012
+Date: 2026-12-10
+Rep: Anna Kowalski
+Prospect: Victor Petrov
+Prospect Email: victor@petrovsecurity.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1012-victor-fake/view
+---
+[00:04] Anna Kowalski: Victor, you had the proposal for a few days. What do you think?
+[00:23] Victor Petrov: The software is good. The guards liked the app. But I have a problem with the cost per guard.
+[00:45] Anna Kowalski: For 90 guards you are on Growth with the extra seats, 7,200 dollars a year.
+[01:05] Victor Petrov: Security is a low margin business. Seven thousand two hundred is a lot for a scheduling tool.
+[01:27] Anna Kowalski: How do you calculate what scheduling costs you today?
+[01:45] Victor Petrov: Today it costs me a planner's afternoon and a spreadsheet. That is nearly free.
+[02:06] Anna Kowalski: And the missed shifts you mentioned?
+[02:22] Victor Petrov: They hurt, yes. But I can't justify this price. If it were four thousand I would sign today.
+[02:44] Anna Kowalski: I can't go that low. I can remove SMS reminders and get to 6,400.
+[03:03] Victor Petrov: Still too much. I will have to pass for now.
+[03:20] Anna Kowalski: Understood. I will leave the proposal open until the end of the month.

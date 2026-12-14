@@ -1,0 +1,18 @@
+Call ID: C-1006
+Date: 2026-12-14
+Rep: Anna Kowalski
+Prospect: Daniel Ruiz
+Prospect Email:   Daniel.Ruiz@RuizBuilders.example  
+Recording: https://drive.google.com/file/d/1DEMO-C-1006-daniel-fake/view
+---
+[00:04] Anna Kowalski: Daniel, good morning. You told me your site managers still plan crews on a whiteboard.
+[00:26] Daniel Ruiz: A whiteboard and a group chat. With five building sites it does not work any more.
+[00:47] Anna Kowalski: In Tallyboard each site is a board, and you can move a crew between sites in seconds.
+[01:08] Daniel Ruiz: I tried it with two sites during the trial. The foremen got it without training.
+[01:29] Anna Kowalski: For 45 workers that is the Growth plan, 4,800 dollars a year.
+[01:48] Daniel Ruiz: Fine. Does it work offline? Some sites have bad signal.
+[02:06] Anna Kowalski: The mobile app keeps the last schedule and syncs when it is back online.
+[02:26] Daniel Ruiz: Good enough. Let's do it. I want to start Monday.
+[02:43] Anna Kowalski: Excellent. Payment link is on its way.
+[02:59] Daniel Ruiz: I am paying it now while we talk. Done.
+[03:15] Anna Kowalski: I can see it. Welcome, Daniel.

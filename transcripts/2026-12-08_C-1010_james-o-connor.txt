@@ -1,0 +1,18 @@
+Call ID: C-1010
+Date: 2026-12-08
+Rep: Sarah Mitchell
+Prospect: James O'Connor
+Prospect Email: james@oconnorhotels.example
+Recording: https://drive.google.com/file/d/1DEMO-C-1010-james-fake/view
+---
+[00:04] Sarah Mitchell: James, how did housekeeping get on with the trial?
+[00:22] James O'Connor: Very well. The head housekeeper wants to keep it. I am convinced too.
+[00:42] Sarah Mitchell: Wonderful. For 50 staff the Growth plan is 4,800 dollars a year.
+[01:01] James O'Connor: The price is fine. The thing is, I can't sign this myself.
+[01:19] Sarah Mitchell: Who else is involved?
+[01:33] James O'Connor: Anything above two thousand needs sign-off from our owner, and she is travelling until next week.
+[01:56] Sarah Mitchell: Would a one-page summary help you present it?
+[02:13] James O'Connor: Yes, that would help. Costs, the trial results and the cancellation terms.
+[02:33] Sarah Mitchell: I will send it today. When do you expect an answer?
+[02:51] James O'Connor: I will see her next Tuesday. I can't promise the outcome, but I will recommend it.
+[03:12] Sarah Mitchell: Thank you. I will follow up on Wednesday.
